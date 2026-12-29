@@ -1,0 +1,26 @@
+{
+  "name": "US · Consumer prices",
+  "hosts": [
+    "api.bls.gov"
+  ],
+  "credentials": [
+    "BLS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_consumer_prices",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "BLS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_CONSUMER_PRICES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
